@@ -1,11 +1,11 @@
 // Cute Puzzle — service worker
 // Cache só deste jogo, prefixo cute-puzzle- (nunca apaga cache de outros jogos).
 // As 8 fotos prontas já estão embutidas no index.html (data URI), por isso não entram aqui.
-const CACHE = "cute-puzzle-v1";
+const CACHE = "cute-puzzle-v2";
 const PREFIX = "cute-puzzle-";
 const FILES = [
   "./", "./index.html", "./manifest.webmanifest",
-  "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"
+  "./%C3%8Dcone%20192.png", "./%C3%8Dcone%20512.png", "./%C3%8Dcone%20maskable.png"
 ];
 
 self.addEventListener("install", e => {
